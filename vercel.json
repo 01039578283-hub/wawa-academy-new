@@ -126,5 +126,6 @@
       "destination": "https://xn--ol5ba64b839b.com/%EC%84%A0%EC%83%9D%EB%8B%98%EC%B0%BE%EA%B8%B0/%EC%A4%91%EB%8F%99%EC%A0%90%28W%2B%29/",
       "permanent": true
     }
-  ]
+  ],
+  "git": {"deploymentEnabled": false}
 }
